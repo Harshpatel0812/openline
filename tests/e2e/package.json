@@ -7,7 +7,7 @@
     "e2e": "playwright test"
   },
   "devDependencies": {
-    "@playwright/test": "^1.49.0",
-    "smtp-server": "^3.21.4"
+    "@playwright/test": "^1.65.2",
+    "smtp-server": "^3.21.9"
   }
 }
